@@ -1,0 +1,1 @@
+var json_PointKolamRenang_33 = {"type":"FeatureCollection","name":"PointKolamRenang_33","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"Kolam Renang Trita Wening","alamat":"jl diponogoro"},"geometry":{"type":"Point","coordinates":[109.077664924239969,-7.647597371111821]}}]}

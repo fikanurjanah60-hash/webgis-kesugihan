@@ -1,0 +1,1 @@
+var json_PointLapangan_35 = {"type":"FeatureCollection","name":"PointLapangan_35","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"Lapangan sepak bola desa kuripan","alamat":"jl semangka"},"geometry":{"type":"Point","coordinates":[109.079224602746407,-7.645020814306472]}}]}

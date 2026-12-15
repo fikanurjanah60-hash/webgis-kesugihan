@@ -1,0 +1,1 @@
+var json_PointBalaiDesa_40 = {"type":"FeatureCollection","name":"PointBalaiDesa_40","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"kantor baladesa","alamat":"jl.kendang"},"geometry":{"type":"Point","coordinates":[109.083308712637944,-7.65188167400661]}}]}
